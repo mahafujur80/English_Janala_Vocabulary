@@ -1,102 +1,101 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- title and logo  -->
-    <title>English Janala</title>
-    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
-    <!-- tailwind and daisyUI -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/daisyui@5"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- google font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet"
-    />
-    <!-- font aswesome cnd  -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="stylesheet" href="./style/style.css" />
-  </head>
 
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- title and logo  -->
+  <title>English Janala</title>
+  <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+  <!-- tailwind and daisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <!-- font aswesome cnd  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+
+<body>
+
+  <div id="loader" class="fixed inset-0 z-50 flex items-center justify-center bg-transparent">
+    <div class="flex flex-col items-center p-8 bg-transparent">
+      <!-- Transparent Multi-Bar Loader -->
+      <div class="flex items-end space-x-2 mb-4">
+        <span
+          class="w-4 h-16 bg-gradient-to-t from-cyan-400/80 to-blue-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.1s]"></span>
+        <span
+          class="w-4 h-24 bg-gradient-to-t from-purple-400/80 to-pink-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.2s]"></span>
+        <span
+          class="w-4 h-20 bg-gradient-to-t from-emerald-400/80 to-teal-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.3s]"></span>
+        <span
+          class="w-4 h-28 bg-gradient-to-t from-orange-400/80 to-red-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.4s]"></span>
+        <span
+          class="w-4 h-18 bg-gradient-to-t from-yellow-400/80 to-amber-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite]"></span>
+      </div>
+
+      <!-- Transparent Text -->
+      <p
+        class="text-blue-400 font-bold text-lg tracking-wide drop-shadow-lg animate-pulse bg-gradient-to-r from-white to-gray-200 bg-clip-text">
+        লোড হচ্ছে...
+      </p>
+    </div>
+  </div>
+
+
+  <!-- <div id="loader" class="flex justify-center items-center min-h-screen">
+    <div class="">
+    <span class="loading loading-bars loading-xl"></span>
+  </div>
+</div> -->
+
+  <div id="contents" class="content hidden">
+
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
           <div class="dropdown">
             <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-5 w-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M4 6h16M4 12h8m-8 6h16"
-                />
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
               </svg>
             </div>
-            <ul
-              tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow space-y-1"
-            >
+            <ul tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow space-y-1">
               <li>
-                <a href="" class=""
-                  ><i class="fa-solid fa-circle-question"></i>FAQ</a
-                >
+                <a href="" class=""><i class="fa-solid fa-circle-question"></i>FAQ</a>
               </li>
               <li>
-                <a href="" class=""
-                  ><i class="fa-solid fa-book-open"></i>Learn</a
-                >
+                <a href="" class=""><i class="fa-solid fa-book-open"></i>Learn</a>
               </li>
               <li>
-                <a href="" class=""
-                  ><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a
-                >
+                <a href="" class=""><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a>
               </li>
             </ul>
           </div>
-          <a href=" " class="flex items-center gap-1"
-            ><span class="text-xl font-bold">English</span>
+          <a href=" " class="flex items-center gap-1"><span class="text-xl font-bold">English</span>
             <img src="./assets/logo.png" alt="" />
-            <span class="text-xl font-bangla text-xl font-semibold"
-              >জানালা</span
-            ></a
-          >
+            <span class="text-xl font-bangla text-xl font-semibold">জানালা</span></a>
         </div>
         <div class="navbar-end hidden lg:flex">
           <ul class="menu menu-horizontal px-1 space-x-4">
             <li>
-              <a href="" class="btn btn-outline btn-primary"
-                ><i class="fa-solid fa-circle-question"></i>FAQ</a
-              >
+              <a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-circle-question"></i>FAQ</a>
             </li>
             <li>
-              <a href="" class="btn btn-outline btn-primary"
-                ><i class="fa-solid fa-book-open"></i>Learn</a
-              >
+              <a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-book-open"></i>Learn</a>
             </li>
             <li>
-              <a href="" class="btn btn-outline btn-primary"
-                ><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a
-              >
+              <a href="" class="btn btn-outline btn-primary"><i
+                  class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a>
             </li>
           </ul>
         </div>
@@ -118,17 +117,9 @@
           <div class="">
             <fieldset class="fieldset">
               <label class="label">Email</label>
-              <input
-                type="email"
-                class="input max-md:w-full"
-                placeholder="Email"
-              />
+              <input type="email" class="input max-md:w-full" placeholder="Email" />
               <label class="label">Password</label>
-              <input
-                type="password"
-                class="input max-md:w-full"
-                placeholder="Password"
-              />
+              <input type="password" class="input max-md:w-full" placeholder="Password" />
             </fieldset>
 
             <button class="btn btn-primary mt-3 max-md:w-full">
@@ -147,10 +138,7 @@
         <span class="text-sky-500">Let's</span> Learn Vocabularies
       </h2>
 
-      <div
-        id="lesson-container"
-        class="flex gap-4 justify-center flex-wrap"
-      ></div>
+      <div id="lesson-container" class="flex gap-4 justify-center flex-wrap"></div>
 
       <!-- <div id="empty-message" class="bg-base-300 w-11/12 mx-auto rounded-xl h-30 my-10 flex items-center justify-center flex-col gap-2">
            <small class="font-bangla opacity-[0.7] text-sm">আপনি এখনো কোন Lesson Select করেননি</small>
@@ -163,12 +151,7 @@
       <div class="join">
         <div>
           <label class="input validator join-item">
-            <input
-              id="input-search"
-              type="search"
-              placeholder="Search Vocabulary"
-              required
-            />
+            <input id="input-search" type="search" placeholder="Search Vocabulary" required />
           </label>
         </div>
         <button id="btn-search" class="btn btn-primary join-item">
@@ -178,18 +161,31 @@
     </section>
 
     <section id="spinner" class="flex justify-center items-center py-10 hidden">
-      <div class="flex w-52 flex-col gap-4 w-[30%]">
-        <div class="skeleton h-32 w-full"></div>
-        <div class="skeleton h-4 w-28"></div>
-        <div class="skeleton h-4 w-full"></div>
-        <div class="skeleton h-4 w-full"></div>
+      <div class="flex flex-col items-center p-8 bg-transparent">
+        <!-- Transparent Multi-Bar Loader -->
+        <div class="flex items-end space-x-2 mb-4">
+          <span
+            class="w-4 h-16 bg-gradient-to-t from-cyan-400/80 to-blue-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.1s]"></span>
+          <span
+            class="w-4 h-24 bg-gradient-to-t from-purple-400/80 to-pink-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.2s]"></span>
+          <span
+            class="w-4 h-20 bg-gradient-to-t from-emerald-400/80 to-teal-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.3s]"></span>
+          <span
+            class="w-4 h-28 bg-gradient-to-t from-orange-400/80 to-red-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite] [animation-delay:0.4s]"></span>
+          <span
+            class="w-4 h-18 bg-gradient-to-t from-yellow-400/80 to-amber-500/80 backdrop-blur-sm rounded-full shadow-lg animate-[bounce_0.8s_ease-in-out_infinite]"></span>
+        </div>
+
+        <!-- Transparent Text -->
+        <p
+          class="text-blue-400 font-bold text-lg tracking-wide drop-shadow-lg animate-pulse bg-gradient-to-r from-white to-gray-200 bg-clip-text">
+          লোড হচ্ছে...
+        </p>
       </div>
     </section>
 
-    <section
-      id="word-container"
-      class="bg-base-300 w-11/12 mx-auto rounded-xl p-10 my-10 grid grid-cols-3 gap-5 max-md:grid-cols-1"
-    >
+    <section id="word-container"
+      class="bg-base-300 w-11/12 mx-auto rounded-xl p-10 my-10 grid grid-cols-3 gap-5 max-md:grid-cols-1">
       <!-- <div class="bg-white text-center py-10 px-5 rounded-xl space-y-2">
        <h1 class="text-2xl font-bold">Eager</h1>
        <p class="font-semibold opacity-80">Meaning / Pronounciation</p>
@@ -207,9 +203,7 @@
            <h2 class="font-bangla text-2xl font-semibold">নেক্সট Lesson এ যান</h2>
        </div> -->
       <div class="col-span-full text-center">
-        <small class="font-bangla opacity-[0.7] text-sm"
-          >আপনি এখনো কোন Lesson Select করেননি</small
-        >
+        <small class="font-bangla opacity-[0.7] text-sm">আপনি এখনো কোন Lesson Select করেননি</small>
         <h2 class="font-bangla text-2xl font-semibold">
           একটি Lesson Select করুন।
         </h2>
@@ -264,7 +258,11 @@
             <button class="font-bold FAQ-btn">+</button>
           </div>
           <p class="opacity-85 hidden FAQ-paragraph">
-            You can start your learning journey by exploring our beginner-friendly lessons, which are designed to help you understand English basics easily. Along with the lessons, you can try interactive exercises and quizzes to practice what you’ve learned and track your progress. We also provide structured courses that guide you step by step, helping you gradually improve your reading, writing, speaking, and vocabulary skills. This way, you can learn at your own pace and build a strong foundation in English.
+            You can start your learning journey by exploring our beginner-friendly lessons, which are designed to help
+            you understand English basics easily. Along with the lessons, you can try interactive exercises and quizzes
+            to practice what you’ve learned and track your progress. We also provide structured courses that guide you
+            step by step, helping you gradually improve your reading, writing, speaking, and vocabulary skills. This
+            way, you can learn at your own pace and build a strong foundation in English.
           </p>
         </div>
         <div class="bg-base-300 py-2 px-3 rounded-xl space-y-2 FAQ-minaDiv">
@@ -275,7 +273,9 @@
             <button class="font-bold FAQ-btn">+</button>
           </div>
           <p class="opacity-85 hidden FAQ-paragraph">
-            Yes, this website is completely free to use. You can access all courses, lessons, and practice materials without paying any fees. There is no subscription or hidden charges, so you can learn at your own pace without worrying about costs.
+            Yes, this website is completely free to use. You can access all courses, lessons, and practice materials
+            without paying any fees. There is no subscription or hidden charges, so you can learn at your own pace
+            without worrying about costs.
           </p>
         </div>
         <div class="bg-base-300 py-2 px-3 rounded-xl space-y-2 FAQ-minaDiv">
@@ -286,7 +286,9 @@
             <button class="font-bold FAQ-btn">+</button>
           </div>
           <p class="opacity-85 hidden FAQ-paragraph">
-            No, you do not need to create an account to use this website. You can explore all lessons, exercises, and learning materials freely. Creating an account is optional, and even without one, you can fully enjoy the resources and practice English anytime you want.
+            No, you do not need to create an account to use this website. You can explore all lessons, exercises, and
+            learning materials freely. Creating an account is optional, and even without one, you can fully enjoy the
+            resources and practice English anytime you want.
           </p>
         </div>
         <div class="bg-base-300 py-2 px-3 rounded-xl space-y-2 FAQ-minaDiv">
@@ -297,7 +299,10 @@
             <button class="font-bold FAQ-btn">+</button>
           </div>
           <p class="opacity-85 hidden FAQ-paragraph">
-            You can build your English vocabulary by reading books, articles, and stories regularly. Make a habit of learning new words every day and try to use them in sentences. You can also use flashcards or vocabulary apps, and practice speaking with friends or online partners. Consistency and regular practice are the keys to remembering new words effectively.
+            You can build your English vocabulary by reading books, articles, and stories regularly. Make a habit of
+            learning new words every day and try to use them in sentences. You can also use flashcards or vocabulary
+            apps, and practice speaking with friends or online partners. Consistency and regular practice are the keys
+            to remembering new words effectively.
           </p>
         </div>
         <div class="bg-base-300 py-2 px-3 rounded-xl space-y-2 FAQ-minaDiv">
@@ -308,7 +313,9 @@
             <button class="font-bold FAQ-btn">+</button>
           </div>
           <p class="opacity-85 hidden FAQ-paragraph">
-            No, we do not provide certificates for completed courses at this time. However, you can still complete all the lessons, practice exercises, and quizzes to improve your English skills. Certificates are not required to benefit from the courses, and you can continue learning at your own pace without any formal recognition.
+            No, we do not provide certificates for completed courses at this time. However, you can still complete all
+            the lessons, practice exercises, and quizzes to improve your English skills. Certificates are not required
+            to benefit from the courses, and you can continue learning at your own pace without any formal recognition.
           </p>
         </div>
       </div>
@@ -317,23 +324,18 @@
     <footer class="bg-sky-100 py-15">
       <div class="flex justify-between max-sm:flex-col max-sm:gap-10 w-11/12 mx-auto">
         <div>
-          <a href=" " class="flex items-center gap-1"
-            ><span class="text-xl font-bold">English</span>
+          <a href=" " class="flex items-center gap-1"><span class="text-xl font-bold">English</span>
             <img src="./assets/logo.png" alt="" />
-            <span class="text-xl font-bangla text-xl font-semibold"
-              >জানালা</span
-            >
+            <span class="text-xl font-bangla text-xl font-semibold">জানালা</span>
           </a>
           <p class="font-bangla opacity-80">ইংরেজি শিখুন সহজে</p>
-          <small class="opacity-80"
-            >Copy &copy; Right All Reserve English
-            <span class="font-bangla">জানালা</span></small
-          >
+          <small class="opacity-80">Copy &copy; Right All Reserve English
+            <span class="font-bangla">জানালা</span></small>
         </div>
         <div>
           <h2 class="font-bold text-xl pb-2">Follow Us</h2>
           <div class="space-x-2 bottom-logo">
-            <a href="" ><i class="fa-brands fa-facebook"></i> </a>
+            <a href=""><i class="fa-brands fa-facebook"></i> </a>
             <a href="#"><i class="fa-brands fa-youtube"></i> </a>
             <a href="#"><i class="fa-brands fa-instagram"></i> </a>
             <a href="#"><i class="fa-brands fa-github"></i> </a>
@@ -341,6 +343,9 @@
         </div>
       </div>
     </footer>
-    <script src="./script/index.js"></script>
-  </body>
+  </div>
+  </script>
+  <script src="./script/index.js"></script>
+</body>
+
 </html>
