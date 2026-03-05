@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+*{
+    font-family: "Poppins", sans-serif;
+}
+.font-bangla{
+    font-family: "Hind Siliguri", sans-serif;
+}
+
+
+/* for button toggleing */
+.actived{
+    background-color: #422ad5;
+    color:white;
+};
+
+.bottom-logo a i{
+    font-size: 200px;
+}
